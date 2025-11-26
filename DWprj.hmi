@@ -2,7 +2,7 @@
 PICFIX=1
 VARCount=64
 Version=-1
-ProVersion=646
+ProVersion=648
 SCREENDSIZE=480X272
 SPADDRESS=5000
 [CMD]
@@ -124,3 +124,7 @@ CMD78=0076=0076
 35=35 New Payment.jpg
 36=36 Home 25 Slot.jpg
 37=37 Admin 25 Slot.jpg
+38=38 Home 20 Slot.jpg
+39=39 Admin 20 Slot.jpg
+40=40 Home 30 Slot.png
+41=41 Admin 30 Slot.png
